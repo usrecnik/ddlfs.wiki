@@ -1,3 +1,5 @@
+Download latest release from https://github.com/usrecnik/ddlfs/releases and install it using apt or yum:
+
 `apt install ./ddlfs-<ver>.deb`  
 `yum localinstall --nogpgcheck ddlfs-<ver>.rpm`
 
